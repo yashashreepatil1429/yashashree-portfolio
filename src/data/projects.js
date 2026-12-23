@@ -1,0 +1,5 @@
+export default [
+{show:true,art:'shop',title:'HireHub',text:'A job-related web app exploring recruitment workflows.',tech:'Python, Flask, MongoDB',repo:'https://github.com/yashashreepatil1429/Hirehub.git',demo:''},
+{show:true,art:'design',title:'MERN Project Using APIs',text:'A MERN application integrating external APIs to deliver dynamic application data.',tech:'MongoDB, Express.js, React.js, Node.js, APIs',repo:'https://github.com/yashashreepatil1429/mern_project_using_APIs.git',demo:''},
+{show:true,art:'list',title:'Campus Event Management System',text:'A platform for managing campus events, participants and event information.',tech:'Web Development',repo:'https://github.com/yashashreepatil1429/campus-event-management.git',demo:''},
+{show:true,art:'design',title:'Social Media Web Application',text:'A social platform with user accounts, posts and authentication.',tech:'Node.js, Express.js, MongoDB, JWT',repo:'https://github.com/yashashreepatil1429/Socialmedia-Webapp-using-node-and-Mongodb.git',demo:''}];

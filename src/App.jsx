@@ -1,0 +1,7 @@
+import {MotionConfig} from 'framer-motion';
+import Navbar from './components/Navbar';import Hero from './components/Hero';import About from './components/About';
+import Skills from './components/Skills';import Internship from './components/Internship';import Projects from './components/Projects';
+import Education from './components/Education';import Certifications from './components/Certifications';
+import Contact from './components/Contact';import Footer from './components/Footer';import BackToTop from './components/BackToTop';
+export default function App(){return <MotionConfig reducedMotion="user"><a className="skip" href="#main">Skip to content</a><Navbar/>
+<main id="main"><Hero/><About/><Skills/><Internship/><Projects/><Education/><Certifications/><Contact/></main><Footer/><BackToTop/></MotionConfig>}
